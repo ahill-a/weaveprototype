@@ -5,4 +5,4 @@ Go to the [webpage](https://ahill-a.github.io/weaveprototype/) and play around w
 
 It's a little rough, as it was only meant to be a quick prototype for testing.
 
-For the finished project, please see [RecordWeaver](https://ahill-a.github.io/games/record-weaver/)
+For the finished project, please see [RecordWeaver](https://ahill-a.github.io/games/record-weaver/).
